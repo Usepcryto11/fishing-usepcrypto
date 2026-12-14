@@ -1,0 +1,33 @@
+/* Pasar Pagi di Dermaga — page shell. The game itself is one canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #06222e;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+}
+#stage {
+  position: relative;
+  width: min(100vw, calc(100vh * 1.6));
+  margin: 0 auto;
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+#fallback {
+  position: absolute;
+  inset: auto 0 8px 0;
+  margin: 0;
+  text-align: center;
+  color: #bfe8ef;
+  font-size: 14px;
+  pointer-events: none;
+}
+body.playing #fallback { display: none; }
